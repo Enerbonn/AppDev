@@ -19,19 +19,6 @@ namespace MVC.Controllers
         {
             return View();
         }
-        public IActionResult Enerbon()
-        {
-            EnerbonModel siEnerbon = new EnerbonModel(
-                19,
-                "Irvin John J. Parulan",
-                "IV OF SPADES ♠",
-                "walA",
-                "Konoha Village, Biringan City",
-                new string[] { "kagebunshin tektik", "BANKAI!", "Transform (Ben 10)" },
-                "https://irvinparulan.com/dipatapos"
-            );
-            return View(siEnerbon);
-        }
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
@@ -40,4 +27,3 @@ namespace MVC.Controllers
         }
     }
 }
-
