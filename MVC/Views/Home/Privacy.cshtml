@@ -1,6 +1,193 @@
 ﻿@{
     ViewData["Title"] = "Privacy Policy";
 }
-<h1>@ViewData["Title"]</h1>
 
-<p>Use this page to detail your site's privacy policy.</p>
+<div class="privacy-wrapper">
+    <!Top Banner>
+        <div class="privacy-header">
+            <div class="icon-box">🛡️</div>
+            <h1>Data Privacy Policy</h1>
+            <p>Committed to protecting your personal information and ensuring academic transparency for our school
+                system.</p>
+                <span class="last-updated">Last updated: October 15, 2026</span>
+            </div>
+
+            <!Content Section Navigation Tabs>
+                <div class="privacy-content-container">
+                    <div class="sidebar-nav">
+                        <button class="nav-pill active" onclick="showTab(event, 'tab-intro')">Introduction</button>
+                        <button class="nav-pill" onclick="showTab(event, 'tab-data')">Data Collection</button>
+                        <button class="nav-pill" onclick="showTab(event, 'tab-use')">Use of Data</button>
+                        <button class="nav-pill" onclick="showTab(event, 'tab-security')">Confidentiality</button>
+                    </div>
+
+                    <div class="main-content-box">
+                        <!Introduction>
+                            <div id="tab-intro" class="tab-content active">
+                                <h3>Introduction</h3>
+                                <p>Welcome to our official project portal developed for our school requirements (PUP). This
+                                    Privacy Policy explains how we handle any information you share while navigating our web
+                                    platform.</p>
+                                    <p>We ensure safe handling practices to maintain secure interactions across all student
+                                        portfolio pages.</p>
+                                    </div>
+
+                                    <!Data Collection>
+                                        <div id="tab-data" class="tab-content">
+                                            <h3>Data Collection</h3>
+                                            <p>We only collect basic profile inputs like your name, student status, skills, and
+                                                hobbies that you manually input into your student portal.</p>
+                                                <p>No hidden trackers or external cookies are utilized on this application.</p>
+                                            </div>
+
+                                            <!Use of Data>
+                                                <div id="tab-use" class="tab-content">
+                                                    <h3>Use of Data</h3>
+                                                    <p>The information gathered here is strictly used to display your portfolio details
+                                                        dynamically via our ASP.NET Core MVC architecture.</p>
+                                                        <p>It helps showcase functionality such as view mapping, model binding, and layout
+                                                            rendering for our coursework.</p>
+                                                        </div>
+
+                                                        <!Tab 4: Security>
+                                                            <div id="tab-security" class="tab-content">
+                                                                <h3>Confidentiality & Security</h3>
+                                                                <p>All data entered into this system remains strictly confidential, running
+                                                                    securely on your local environment (localhost).</p>
+                                                                    <p>We do not share, sell, or trade your personal school project data with any
+                                                                        third-party entities.</p>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+
+                                                        <style>
+                                                            .privacy-wrapper {
+                                                                margin: -20px -15px 0 -15px;
+                                                                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                                                            }
+
+                                                            .privacy-header {
+                                                                background: linear-gradient(135deg, #4a154b, #b91d73);
+                                                                color: white;
+                                                                text-align: center;
+                                                                padding: 50px 20px 45px 20px;
+                                                            }
+
+                                                            .privacy-header .icon-box {
+                                                                font-size: 2.2rem;
+                                                                background: rgba(255, 255, 255, 0.15);
+                                                                width: 65px;
+                                                                height: 65px;
+                                                                line-height: 65px;
+                                                                border-radius: 50%;
+                                                                margin: 0 auto 12px auto;
+                                                            }
+
+                                                            .privacy-header h1 {
+                                                                font-size: 2.3rem;
+                                                                font-weight: bold;
+                                                                margin-bottom: 8px;
+                                                            }
+
+                                                            .privacy-header p {
+                                                                font-size: 0.95rem;
+                                                                max-width: 550px;
+                                                                margin: 0 auto 8px auto;
+                                                                opacity: 0.9;
+                                                            }
+
+                                                            .last-updated {
+                                                                font-size: 0.8rem;
+                                                                opacity: 0.75;
+                                                            }
+
+                                                            .privacy-content-container {
+                                                                display: flex;
+                                                                max-width: 950px;
+                                                                margin: -25px auto 40px auto;
+                                                                gap: 20px;
+                                                                padding: 0 20px;
+                                                            }
+
+                                                            .sidebar-nav {
+                                                                background: white;
+                                                                width: 240px;
+                                                                border-radius: 12px;
+                                                                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+                                                                padding: 15px;
+                                                                height: fit-content;
+                                                                display: flex;
+                                                                flex-direction: column;
+                                                                gap: 10px;
+                                                                border: 1px solid #f3d1df;
+                                                            }
+
+                                                            /* Oblong / Pill shaped buttons */
+                                                            .nav-pill {
+                                                                background-color: #faf5f8;
+                                                                border: 1px solid #f0d5e2;
+                                                                padding: 10px 18px;
+                                                                border-radius: 30px;
+                                                                /* Oblong shape */
+                                                                font-weight: 500;
+                                                                color: #666;
+                                                                text-align: left;
+                                                                cursor: pointer;
+                                                                transition: 0.2s;
+                                                                width: 100%;
+                                                            }
+
+                                                            .nav-pill:hover,
+                                                            .nav-pill.active {
+                                                                background: linear-gradient(135deg, #6b2158, #b91d73);
+                                                                color: white;
+                                                                border-color: transparent;
+                                                                font-weight: 600;
+                                                                box-shadow: 0 2px 8px rgba(185, 29, 115, 0.3);
+                                                            }
+
+                                                            .main-content-box {
+                                                                background: white;
+                                                                flex: 1;
+                                                                border-radius: 12px;
+                                                                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+                                                                padding: 35px;
+                                                                border: 1px solid #f3d1df;
+                                                            }
+
+                                                            .tab-content {
+                                                                display: none;
+                                                            }
+
+                                                            .tab-content.active {
+                                                                display: block;
+                                                            }
+
+                                                            .main-content-box h3 {
+                                                                color: #b91d73;
+                                                                font-weight: bold;
+                                                                margin-bottom: 12px;
+                                                            }
+
+                                                            .main-content-box p {
+                                                                color: #444;
+                                                                line-height: 1.6;
+                                                                margin-bottom: 12px;
+                                                            }
+                                                        </style>
+
+                                                        <script>
+                                                            function showTab(evt, tabId) {
+                                                                let contents = document.getElementsByClassName("tab-content");
+                                                                for (let c of contents) {
+                                                                    c.classList.remove("active");
+                                                                }
+                                                                let pills = document.getElementsByClassName("nav-pill");
+                                                                for (let p of pills) {
+                                                                    p.classList.remove("active");
+                                                                }
+                                                                document.getElementById(tabId).classList.add("active");
+                                                                evt.currentTarget.classList.add("active");
+                                                            }
+                                                        </script>
