@@ -6,10 +6,6 @@ namespace MVC.Controllers
 {
     public class HomeController : Controller
     {
-        public IActionResult Profile()
-        {
-        return View();
-        }
         public IActionResult Index()
 
         {
