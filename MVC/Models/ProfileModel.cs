@@ -1,16 +1,16 @@
-﻿namespace MVC.Models
-
+namespace MVC.Models
 {
-	public class ProfileModel
-	{
-	public int Age { get; set; }
-	public string Name { get; set; }
-	public string Favorite { get; set; }
+    public class ProfileModel
+    {
+        public string Name { get; set; }
+        public string Course { get; set; }
+        public string Hobby { get; set; }
 
-	public ProfileModel(int Age, string Name, string Favorite){
-    this.Age = Age;
-    this.Name = Name;
-	this.Favorite = Favorite;
-	}
-	}
+        public ProfileModel(string name, string course, string hobby)
+        {
+            Name = name;
+            Course = course;
+            Hobby = hobby;
+        }
+    }
 }
