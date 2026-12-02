@@ -8,25 +8,25 @@ namespace MVC.Controllers
     {
         public IActionResult Index()
         {
+
             return View();
+
+
         }
 
         public IActionResult Privacy()
         {
+
             return View();
+
+
         }
-        public IActionResult Enerbon()
+
+        public IActionResult Profile()
         {
-            EnerbonModel siEnerbon = new EnerbonModel(
-                19,
-                "Irvin John J. Parulan",
-                "IV OF SPADES ♠",
-                "walA",
-                "Konoha Village, Biringan City",
-                new string[] { "kagebunshin tektik", "BANKAI!", "Transform (Ben 10)" },
-                "https://irvinparulan.com/dipatapos"
-            );
-            return View(siEnerbon);
+            
+            ProfileModel model1 = new ProfileModel(18, "Irvin", "I love music.");
+            return View(model1);
         }
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
@@ -36,4 +36,3 @@ namespace MVC.Controllers
         }
     }
 }
-
