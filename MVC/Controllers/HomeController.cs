@@ -7,42 +7,26 @@ namespace MVC.Controllers
     public class HomeController : Controller
     {
         public IActionResult Index()
-
         {
+
             return View();
+
+
         }
 
         public IActionResult Privacy()
         {
+
             return View();
-        }
-        
-        public IActionResult Profile()
-        {
-          Profile profile = new Profile("Polytechnic University of the Philippines","Jamila Dela Pena", "09760353970", "Manila, Philippines", new List<string>
-        {
-            "HTML",
-            "CSS",
-            "GitHub",
-            "Git",
-            "C#",
-            "Java"
-        });
-            return View(profile);
+
+
         }
 
-        public IActionResult Enerbon()
+        public IActionResult Profile()
         {
-            EnerbonModel siEnerbon = new EnerbonModel(
-                19,
-                "Irvin John J. Parulan",
-                "IV OF SPADES ♠",
-                "walA",
-                "Konoha Village, Biringan City",
-                new string[] { "kagebunshin tektik", "BANKAI!", "Transform (Ben 10)" },
-                "https://irvinparulan.com/dipatapos"
-            );
-            return View(siEnerbon);
+            
+            ProfileModel model1 = new ProfileModel(18, "Irvin", "I love music.");
+            return View(model1);
         }
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
@@ -52,4 +36,3 @@ namespace MVC.Controllers
         }
     }
 }
-
